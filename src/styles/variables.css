@@ -1,0 +1,2 @@
+:root{--bg:#0B0B0D;--bg2:#141416;--card:#1B1B1F;--text:#F3F0EA;--muted:#99989A;--gold:#C4A36A;--red:#8F2929;color-scheme:dark}
+:root[data-theme=light]{--bg:#F2F1EF;--bg2:#E7E6E3;--card:#fff;--text:#18181A;--muted:#55545A;--gold:#755A28;color-scheme:light}
