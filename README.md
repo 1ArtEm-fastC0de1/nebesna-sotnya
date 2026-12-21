@@ -1,5 +1,8 @@
 # Небесна Сотня. Виконав Ленко Артем Едуардович, 44 група
 
+# <img width="1895" height="900" alt="image" src="https://github.com/user-attachments/assets/3d5e15fb-4260-4ea5-be23-63d82611d342" />
+
+
 ```
 npm install
 npm run dev
